@@ -2,6 +2,7 @@ PATH
   remote: .
   specs:
     ministone (0.1.0)
+      prism (>= 1.0)
       zeitwerk (~> 2.7)
 
 GEM
